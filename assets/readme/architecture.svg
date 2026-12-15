@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="400" viewBox="0 0 1200 400"
+     role="img" aria-labelledby="title desc">
+  <title id="title">FlowMark System Architecture</title>
+  <desc id="desc">Data flow between the React web UI, local Node.js engine, single-source space/ Markdown directory, SAG-Wiki MCP search daemon, and isolated Git snapshot repository.</desc>
+
+  <!-- Opaque rounded dark frame -->
+  <rect x="1" y="1" width="1198" height="398" rx="22" fill="#0b0c0e" stroke="#27272a" stroke-width="2"/>
+
+  <!-- Top title row -->
+  <text x="56" y="52" fill="#eceef2" font-size="25" font-weight="700"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Architecture: Single Source of Truth × Dual Safety</text>
+  <text x="1144" y="52" text-anchor="end" fill="#a1a1aa" font-size="18"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">127.0.0.1:3000 + :24681</text>
+
+  <!-- Column 1: Web UI -->
+  <g transform="translate(56 84)">
+    <rect x="0" y="0" width="300" height="260" rx="16" fill="#111317" stroke="#27272a" stroke-width="1.5"/>
+    <rect x="18" y="18" width="144" height="28" rx="8" fill="#1e1b4b" stroke="#4f46e5" stroke-width="1"/>
+    <text x="90" y="38" text-anchor="middle" fill="#c7d2fe" font-size="18" font-weight="600"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Web Workspace</text>
+    <text x="18" y="76" fill="#eceef2" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">React + Tailwind</text>
+    <line x1="18" y1="96" x2="282" y2="96" stroke="#27272a" stroke-width="1"/>
+
+    <text x="18" y="128" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• Overview &amp; Quick Capture</text>
+    <text x="18" y="160" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• Time Capsule (Day / Week)</text>
+    <text x="18" y="192" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• Interactive Task Board</text>
+    <text x="18" y="224" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• AI Drawer &amp; Ctrl+K Search</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="364" y1="214" x2="424" y2="214" stroke="#6366f1" stroke-width="2.5"/>
+  <polygon points="434,214 420,206 420,222" fill="#6366f1"/>
+  <text x="396" y="198" text-anchor="middle" fill="#a5b4fc" font-size="18"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">/api</text>
+
+  <!-- Column 2: Node.js Core Server -->
+  <g transform="translate(440 84)">
+    <rect x="0" y="0" width="316" height="260" rx="16" fill="#14161c" stroke="#4f46e5" stroke-width="1.8"/>
+    <rect x="18" y="18" width="164" height="28" rx="8" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+    <text x="100" y="38" text-anchor="middle" fill="#e0e7ff" font-size="18" font-weight="600"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">server/index.mjs</text>
+    <text x="18" y="76" fill="#eceef2" font-size="22" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Local Node Engine</text>
+    <line x1="18" y1="96" x2="298" y2="96" stroke="#27272a" stroke-width="1"/>
+
+    <text x="18" y="128" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• Markdown &amp; Task Parser</text>
+    <text x="18" y="160" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• OpenAI-Compat AI Calls</text>
+    <text x="18" y="192" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• SAG-Wiki MCP Client</text>
+    <text x="18" y="224" fill="#d4d4d8" font-size="18.5"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">• Pre/Post Snapshot Lock</text>
+  </g>
+
+  <!-- Arrows 2 -> Right cards -->
+  <path d="M 762 150 L 824 150" stroke="#10b981" stroke-width="2.5"/>
+  <polygon points="834,150 820,142 820,158" fill="#10b981"/>
+
+  <path d="M 762 282 L 824 282" stroke="#6366f1" stroke-width="2.5"/>
+  <polygon points="834,282 820,274 820,290" fill="#6366f1"/>
+
+  <!-- Top Right: space/ -->
+  <g transform="translate(840 84)">
+    <rect x="0" y="0" width="304" height="122" rx="16" fill="#111317" stroke="#059669" stroke-width="1.5"/>
+    <text x="18" y="34" fill="#6ee7b7" font-size="22" font-weight="700"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">space/ Data Store</text>
+    <text x="18" y="66" fill="#e4e4e7" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Daily/ · Projects/ · Reports/</text>
+    <text x="18" y="96" fill="#a1a1aa" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Docs/ (PDF · Word · PPT · TXT)</text>
+  </g>
+
+  <!-- Bottom Right Left: SAG-Wiki -->
+  <g transform="translate(840 222)">
+    <rect x="0" y="0" width="146" height="122" rx="16" fill="#111317" stroke="#27272a" stroke-width="1.5"/>
+    <text x="16" y="34" fill="#a5b4fc" font-size="20" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">SAG-Wiki</text>
+    <text x="16" y="66" fill="#d4d4d8" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Zero-vector</text>
+    <text x="16" y="96" fill="#a1a1aa" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Line citations</text>
+  </g>
+
+  <!-- Bottom Right Right: Git Guard -->
+  <g transform="translate(998 222)">
+    <rect x="0" y="0" width="146" height="122" rx="16" fill="#111317" stroke="#27272a" stroke-width="1.5"/>
+    <text x="16" y="34" fill="#6ee7b7" font-size="20" font-weight="700"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Git Guard</text>
+    <text x="16" y="66" fill="#d4d4d8" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Diff review</text>
+    <text x="16" y="96" fill="#a1a1aa" font-size="18"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Safe rollback</text>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="56" y="376" fill="#71717a" font-size="18"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">All notes remain in plain Markdown under space/; API keys stay local in data/llm-config.json (gitignored).</text>
+</svg>

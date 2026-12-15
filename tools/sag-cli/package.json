@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@zleap-ai/sag": "^0.4.8"
+  }
+}

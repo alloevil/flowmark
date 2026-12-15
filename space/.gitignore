@@ -1,0 +1,20 @@
+# SilverBullet runtime & binary plug caches
+.silverbullet*
+.AI
+*.db
+*.db-wal
+*.db-shm
+*.plug.js
+*.js.map
+
+# Generated ephemeral view pages
+WikiSearch.md
+GitHistory.md
+
+# Sensitive API keys & local credentials (never commit)
+Library/Secrets.md
+
+# OS noise
+Thumbs.db
+.DS_Store
+desktop.ini

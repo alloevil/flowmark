@@ -1,0 +1,15 @@
+# Exclude version control, runtime caches, binary plugs, scripts, and secrets from SAG-Wiki index
+.git/**
+.silverbullet*/**
+.AI
+WikiSearch.md
+GitHistory.md
+*.db
+*.db-wal
+*.db-shm
+*.plug.js
+*.js.map
+Library/**
+# SAG Wiki index options: begin
+# {"extensions":["docx","html","md","pdf","pptx","txt","xlsx"],"file_types":{"markdown":true,"text":true,"code":false,"config":false},"convert_other_formats":false}
+# SAG Wiki index options: end

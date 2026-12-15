@@ -1,0 +1,35 @@
+# Portable binaries & downloaded archives
+bin/
+*.exe
+*.zip
+*.7z
+
+# Node dependencies & frontend build output
+node_modules/
+web/dist/
+
+# Local runtime state, API keys, logs & credentials
+data/
+LOCAL_LOGIN.txt
+.env
+.env.*
+*.log
+*.pid
+
+# Embedded workspace Git snapshots, SilverBullet caches & local secrets
+space/.git/
+space/.AI
+space/.silverbullet*
+space/*.db
+space/*.db-wal
+space/*.db-shm
+space/Library/Secrets.md
+space/Library/justyns/silverbullet-ai/*.plug.js
+space/*.js.map
+space/WikiSearch.md
+space/GitHistory.md
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
